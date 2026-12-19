@@ -33,4 +33,17 @@
 
 .card div {
   padding: 1.2rem;
+  flex-grow: 1;
+}
+
+#intro h3{
+  margin-top: -1rem;
+  margin-bottom: 3rem;
+}
+
+#intro h1 {
+  font-size: 3rem;
+  margin-bottom: 0;
+  color: #DBD56E;
+  text-shadow: 0 0 0 black;
 }

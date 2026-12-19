@@ -7,8 +7,10 @@ export default function MainContent() {
   return (
     <>
       <main className="container">
-        <h1 className="text-center">ellazi</h1>
-        <h3>My cities</h3>
+        <section id='intro'>
+          <h1 className="text-center">ellazi</h1>
+          <h3 className="text-center">My cities</h3>
+        </section>
 
         <div className="card-container">
           <div className="card">
@@ -22,7 +24,7 @@ export default function MainContent() {
           <div className="card">
             <div>
               <h3>Chengdu</h3>
-              <p>City of pandas, spiciness and history</p>
+              <p>City of pandas, spice and history</p>
             </div>
             <img src={chengdu} alt="chengdu" className='card-img-flipped' />
           </div>
