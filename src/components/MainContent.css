@@ -1,0 +1,36 @@
+.card {
+  display: flex;
+  height: 10rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #0000005d;
+  align-items: center;
+}
+
+.card img {
+  width: 200px;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-img {
+  border-radius: 10px 0 0 10px;
+}
+
+.card-img-flipped {
+  border-radius: 0 10px 10px 0;
+}
+
+.card h3 {
+  margin-bottom: 0;
+}
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-block: 0.8rem;
+}
+
+.card div {
+  padding: 1.2rem;
+}
